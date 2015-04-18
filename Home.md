@@ -9,7 +9,7 @@ This command should be run by the user `pi` (note the `$`).
     $ whoami
     pi
 
-The following command should be run as `root` or through `sudo`:
+The following command must be run as `root` or through `sudo` (note the `#`):
 
     # whoami
     root
