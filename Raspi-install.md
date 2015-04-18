@@ -24,7 +24,7 @@ _Incomplete docs... Please extend ;)_
 
 ## supervisord
 
-supervisord starts at boot time:
+supervisord starts the following processes at boot time:
 
 * homeVisit node.js server
 * hardware scripts (button_client and alike)
