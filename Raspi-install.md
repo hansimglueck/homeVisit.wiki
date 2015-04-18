@@ -6,6 +6,11 @@ _Incomplete docs... Please extend ;)_
 
     # apt-get install supervisor (...)
 
+## Checkout source code
+
+    $ cd
+    $ git clone git@github.com:hansimglueck/homeVisit.git
+
 ## Wifi AP
 
 ...
