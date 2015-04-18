@@ -1,0 +1,40 @@
+# Install a Raspi from scratch
+
+_Incomplete docs... Please extend ;)_
+
+## Install packages
+
+    # apt-get install supervisor (...)
+
+## Wifi AP
+
+...
+
+## DHCP
+
+...
+
+## Nameserver
+
+...
+
+## MongoDB
+
+...
+
+## supervisord
+
+supervisord starts at boot time:
+
+* homeVisit node.js server
+* hardware scripts (button_client and alike)
+
+Furthermore it monitors services and restarts them in case they crash or are killed.
+
+### Configure
+
+A configure file comes with homeVisit
+
+    # cd /etc/supervisor/conf.d
+    # ln -s /home/pi/homeVisit/homevisit-supervisord.conf homevisit.conf
+
