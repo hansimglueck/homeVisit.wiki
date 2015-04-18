@@ -43,3 +43,4 @@ A configure file comes with homeVisit
     # cd /etc/supervisor/conf.d
     # ln -s /home/pi/homeVisit/homevisit-supervisord.conf homevisit.conf
 
+Have a look [[here|supervisord]] on how to use supervisord.
