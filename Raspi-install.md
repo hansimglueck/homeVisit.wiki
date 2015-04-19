@@ -45,6 +45,6 @@ A configure file comes with homeVisit
 
 Needs log-directory:
 
-    # mkdir /home/pi/homeVisit/log
+    # mkdir /home/pi/homeVisit/logs
 
 Have a look [[here|supervisord]] on how to use supervisord.
