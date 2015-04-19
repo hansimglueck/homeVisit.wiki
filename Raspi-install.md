@@ -43,4 +43,8 @@ A configure file comes with homeVisit
     # cd /etc/supervisor/conf.d
     # ln -s /home/pi/homeVisit/homevisit-supervisord.conf homevisit.conf
 
+Needs log-directory:
+
+    # mkdir /home/pi/homeVisit/log
+
 Have a look [[here|supervisord]] on how to use supervisord.
