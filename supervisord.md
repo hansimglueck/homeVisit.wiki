@@ -5,9 +5,9 @@ Starts homeVisit and all hardware scripts automatically at system boot. If a scr
 ## Important commands
 
     sudo supervisorctl status
-    sudo supervisorctl restart homevisit
-    sudo supervisorctl stop homevisit
-    sudo supervisorctl start homevisit
+    sudo supervisorctl restart homevisit_server
+    sudo supervisorctl stop homevisit_server
+    sudo supervisorctl start homevisit_server
 
 ## Show logs
 
