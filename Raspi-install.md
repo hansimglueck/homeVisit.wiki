@@ -25,7 +25,7 @@ _Incomplete docs... Please extend ;)_
 
 ## MongoDB
 
-...
+http://www.widriksson.com/install-mongodb-raspberrypi/
 
 ## supervisord
 
