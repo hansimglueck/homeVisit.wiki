@@ -31,11 +31,11 @@ bei problemen mit der datenbank wegen sd-card hart raus:
 http://docs.mongodb.org/manual/tutorial/recover-data-following-unexpected-shutdown/
 
 in kurz:
-#sudo /etc/init.d/mongod stop
-#sudo mongod --dbpath /var/lib/mongodb/ --repair
-#sudo chown -R mongodb:nogroup /var/lib/mongodb/
-#sudo /etc/init.d/mongod start
-#sudo /etc/init.d/homevisit restart
+    #sudo /etc/init.d/mongod stop
+    #sudo mongod --dbpath /var/lib/mongodb/ --repair
+    #sudo chown -R mongodb:nogroup /var/lib/mongodb/
+    #sudo /etc/init.d/mongod start
+    #sudo /etc/init.d/homevisit restart
 
 ## supervisord
 
