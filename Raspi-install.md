@@ -4,7 +4,7 @@ _Incomplete docs... Please extend ;)_
 
 ## Install packages
 
-    # apt-get install supervisor (...)
+    # apt-get install tmux mg supervisor (...)
 
 ## Checkout source code
 
