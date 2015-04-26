@@ -10,8 +10,8 @@ i2c-dev
 If existing open:
 sudo nano /etc/modprobe.d/raspi-blacklist.conf
 Comment out:
-#blacklist spi-bcm2708
-#blacklist i2c-bcm2708
+blacklist spi-bcm2708
+blacklist i2c-bcm2708
 
 Open:
 sudo nano /boot/config.txt 
