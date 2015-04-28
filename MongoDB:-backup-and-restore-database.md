@@ -6,7 +6,7 @@ This command will create a directory `dump-2015-04-28` containing all collection
 
 # Restore a homeVisit database dump
 
-The following command will restore a dump created with a command similar to the one above:
+The following command will restore a dump created with the command above:
 
     mongorestore -d homeVisit --dir=dump_2015-04-28/homeVisit --objcheck
 
