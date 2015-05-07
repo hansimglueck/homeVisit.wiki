@@ -15,7 +15,7 @@ _Incomplete docs... Please extend ;)_
 
 http://www.maketecheasier.com/set-up-raspberry-pi-as-wireless-access-point/
 
-## DHCP
+## DHCP/Nameserver/Router
 
     apt-get install dnsmasq
     /etc/dnsmasq.conf:
@@ -40,6 +40,18 @@ http://www.maketecheasier.com/set-up-raspberry-pi-as-wireless-access-point/
     sudo sh -c "iptables-save > /etc/iptables.ipv4.nat"
     in /etc/network/interfaces:
     up iptables-restore < /etc/iptables.ipv4.nat
+
+    sudo nano /etc/iproute2/rt_tables
+    unten eine zeile anfügen:
+    1 rt2
+
+    sudo ip route add 10.0.0.0/24 dev wlan0 src 10.0.0.1 table rt2
+    sudo ip route add default via 10.0.0.1 dev wlan0 table rt2
+    sudo ip rule add from 10.0.0.1/32 table rt2
+    sudo ip rule add to 10.0.0.1/32 table rt2
+
+    sudo apt-get install dnsutils
+
 
 
 ## Nameserver
