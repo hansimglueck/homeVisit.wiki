@@ -17,7 +17,30 @@ http://www.maketecheasier.com/set-up-raspberry-pi-as-wireless-access-point/
 
 ## DHCP
 
-...
+    apt-get install dnsmasq
+    /etc/dnsmasq.conf:
+    local=/visit.eu/
+    expand-hosts
+    domain=visit.eu
+    dhcp-range=wlan0,10.0.0.100,10.0.0.199,12h
+    interface=wlan0
+
+
+    /etc/hosts:
+    10.0.0.1 home
+
+    Routing:
+    sudo nano /etc/sysctl.conf
+    # Uncomment the next line to enable packet forwarding for IPv4
+    net.ipv4.ip_forward=1
+
+    sudo iptables -t nat -A POSTROUTING -o wlan1 -j MASQUERADE
+    sudo iptables -A FORWARD -i wlan1 -o wlan0 -m state --state RELATED,ESTABLISHED -j ACCEPT
+    sudo iptables -A FORWARD -i wlan0 -o wlan1 -j ACCEPT
+    sudo sh -c "iptables-save > /etc/iptables.ipv4.nat"
+    in /etc/network/interfaces:
+    up iptables-restore < /etc/iptables.ipv4.nat
+
 
 ## Nameserver
 
