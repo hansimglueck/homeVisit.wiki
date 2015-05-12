@@ -13,3 +13,34 @@ AutoSSH does exactly this monitoring the connection and restarting it on demand.
 
 1. The Raspi tries to establish a SSH tunnel to the remote server and its own SSH port is forwarded to a port on the remote server. Convention is to start at port `10000` and count up.
 1. Once the tunnel is established, it is possible for an admin to connect to port `1000x` on the remote server to access the sshd on the raspi (and also further tunnel `80` to `localhost`).
+
+## How-to
+
+### On the raspi
+
+Create file: `/home/pi/homeVisit/DIZZICONF`:
+
+    export DIZZIPORT=10001
+    export DIZZIHOST=USERNAME@REMOTEHOST
+
+Create cron jobs for user `pi`:
+
+    $ crontab -e
+
+Add the following line and save:
+
+    @reboot /home/pi/homeVisit/shellscripts/tunnel.sh
+
+Reboot the Raspi.
+
+### To access the raspi
+
+Shell login:
+
+    $ ssh -p10001 pi@REMOTEHOST
+
+Shell login and forwarding raspi port `80` to local port `8080`:
+
+    $ ssh -p10001 -L 8080:localhost:80 pi@REMOTEHOST
+
+You should now be able to open a browser page on `http://localhost:8080/admin`.
