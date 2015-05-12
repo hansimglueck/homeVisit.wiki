@@ -24,7 +24,7 @@ Make sure autossh is installed on the raspi:
 
 Create file: `/home/pi/homeVisit/DIZZICONF`:
 
-    export DIZZIPORT=10001
+    export DIZZIPORT=10000
     export DIZZIHOST=USERNAME@REMOTEHOST
 
 Create cron jobs for user `pi`:
