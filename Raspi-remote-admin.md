@@ -18,6 +18,10 @@ AutoSSH does exactly this monitoring the connection and restarting it on demand.
 
 ### On the raspi
 
+Make sure autossh is installed on the raspi:
+
+    # apt-get install autossh
+
 Create file: `/home/pi/homeVisit/DIZZICONF`:
 
     export DIZZIPORT=10001
