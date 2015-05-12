@@ -41,10 +41,10 @@ Reboot the Raspi.
 
 Shell login:
 
-    $ ssh -p10001 pi@REMOTEHOST
+    $ ssh -p11001 pi@REMOTEHOST
 
 Shell login and forwarding raspi port `80` to local port `8080`:
 
-    $ ssh -p10001 -L 8080:localhost:80 pi@REMOTEHOST
+    $ ssh -p11001 -L 8080:localhost:80 pi@REMOTEHOST
 
 You should now be able to open a browser page on `http://localhost:8080/admin`.
