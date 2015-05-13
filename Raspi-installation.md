@@ -13,6 +13,20 @@ _Incomplete docs... Please extend ;)_
 
 ## Networking: DHCP/Nameserver/Router/NAT/Access Point
 
+### Node number & hostname
+
+Hostnames are constructed from node number: `homevisitpi1`, `homevisitpi2`, `homevisitpi3`, ...
+
+In `/etc/hostname` (`N` node number):
+
+    homevisitpiN
+
+In `/etc/hosts`:
+
+    [...]
+    127.0.1.1       homevisitpiN
+    [...]
+
 ### dnsmasq
 
     # apt-get install dnsmasq
