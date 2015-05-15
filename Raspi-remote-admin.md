@@ -2,7 +2,7 @@ We need remote access to the Raspi.
 
 ## Difficulties
 
-* No fix internet connection
+* No fixed internet connection
 * Raspi is behind router and probably NAT
 * Accessing the Raspi reliably from the Internet is pretty much impossible using port forwardings
 
@@ -11,8 +11,8 @@ We need remote access to the Raspi.
 The Raspi creates a tunneled port forwarding to its own SSH server through a remote server accessible from the internet.
 AutoSSH does exactly this monitoring the connection and restarting it on demand.
 
-1. The Raspi tries to establish a SSH tunnel to the remote server and its own SSH port is forwarded to a port on the remote server. Remote ports are calculated based on raspi hostname: `homevisipi1` uses `11000`, `homevisitpi2` uses `11001` and so on...
-1. Once the tunnel is established, it is possible for an admin to connect to port `1100x` on the remote server to access the sshd on the raspi (and furthermore tunnel raspi port `80` to local machine).
+1. The Raspi tries to establish a SSH tunnel to the remote server and its own SSH port is forwarded to a port on the remote server. Remote ports are calculated based on raspi hostname: `homevisipi1` uses `11001`, `homevisitpi2` uses `11002` and so on...
+1. Once the tunnel is established, it is possible for an admin to connect to port `1100n` on the remote server to access the sshd on the raspi (and furthermore tunnel raspi port `80` to local machine).
 
 ## How-to
 
@@ -27,7 +27,7 @@ Create file: `/home/pi/homeVisit/DIZZICONF`:
     export DIZZIPORT=11000
     export DIZZIHOST=USERNAME@REMOTEHOST
 
-Create cron jobs for user `pi`:
+Create cron job for user `pi`:
 
     $ crontab -e
 
