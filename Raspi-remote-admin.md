@@ -48,3 +48,11 @@ Shell login and forwarding raspi port `80` to local port `8080`:
     $ ssh -p11001 -L 8080:localhost:80 pi@REMOTEHOST
 
 You should now be able to open a browser page on `http://localhost:8080/admin`.
+
+## Nasty firewalls
+
+Another solution was deployed that makes it much harder for firewalls to block our connections:
+
+Another layer of tunneling SSH traffic through a HTTP proxy.
+
+These connections will show up with a port number starting at `12000`.
