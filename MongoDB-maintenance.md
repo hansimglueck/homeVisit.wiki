@@ -6,6 +6,13 @@ This command will create a directory `dump-2015-04-28` containing all collection
 
     mongodump -d homeVisit -o dump-2015-04-28
 
+In case we want to dump just the decks and not the recordings and sessions, we better use single dump-commands per collection (decks, items). Plus eventually gameconfs - just to set a new startdeck.
+This will store these collections all in the same dump-folder, which can be restored at once like below...
+
+    mongodump -d homeVisit -c decks -o dump-2015-04-28
+    mongodump -d homeVisit -c items -o dump-2015-04-28
+    mongodump -d homeVisit -c gameconfs -o dump-2015-04-28
+
 ## Restore a homeVisit database dump
 
 The following command will restore a dump created with the command above:
