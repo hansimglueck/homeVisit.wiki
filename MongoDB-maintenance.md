@@ -13,9 +13,17 @@ This will store these collections all in the same dump-folder, which can be rest
     mongodump -d homeVisit -c items -o dump-2015-04-28
     mongodump -d homeVisit -c gameconfs -o dump-2015-04-28
 
+
+## Copy Dump to PI
+
+To restore the database-dump we just made on a single raspi, we use scp:
+
+    scp -r USER@HOST:dump-2015-04-28 .
+
+
 ## Restore a homeVisit database dump
 
-The following command will restore a dump created with the command above:
+The following command will restore a dump created and copied with the commands above:
 
     mongorestore -d homeVisit --dir=dump_2015-04-28/homeVisit --objcheck
 
