@@ -25,11 +25,11 @@ To restore the database-dump we just made on a single raspi, we use scp:
 
 The following command will restore a dump created and copied with the commands above:
 
-    mongorestore -d homeVisit --dir=dump_2015-04-28/homeVisit --objcheck
+    mongorestore -d homeVisit --dir=dump-2015-04-28/homeVisit --objcheck
 
 If you add the `--drop` flag, all collections will be dropped before importing.
 
-    mongorestore -d homeVisit --dir=dump_2015-04-28/homeVisit --objcheck --drop
+    mongorestore -d homeVisit --dir=dump-2015-04-28/homeVisit --objcheck --drop
 
 _**This is destructive so use with care!**_
 
