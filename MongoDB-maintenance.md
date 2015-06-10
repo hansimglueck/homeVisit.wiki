@@ -46,7 +46,7 @@ _**Always make a backup before using this script!**_
 
 # MongoShell
 
-   mongo
+    mongo
 
 opens up the mongo-shell
 
