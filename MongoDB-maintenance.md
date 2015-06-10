@@ -42,3 +42,16 @@ There is a script that deletes all items which are not referenced by any deck:
     node homevisit_components/mongo/purgeStaleItems.js
 
 _**Always make a backup before using this script!**_
+
+
+# MongoShell
+
+   mongo
+
+opens up the mongo-shell
+
+    use homeVisit
+    db.sessions.find().count()
+    db.sessions.remove({})
+
+
