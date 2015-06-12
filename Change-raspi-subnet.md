@@ -23,4 +23,4 @@ New subnet: `10.42.187.0`
 
 ## Change the IP address of the APs
 
-10.42.187.2
+Login in the admin of the AP, change the AP Ip address to `10.42.187.2`.
