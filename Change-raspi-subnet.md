@@ -24,3 +24,9 @@ New subnet: `10.42.187.0`
 ## Change the IP address of the APs
 
 Login in the admin of the AP, change the AP Ip address to `10.42.187.2`.
+
+## In the code change
+
+game/setupMonitoring.js
+
+    ping.sys.probe('10.42.187.2', function (isAlive) {
