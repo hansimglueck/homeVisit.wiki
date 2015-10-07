@@ -37,7 +37,7 @@ wie 1. oben
 wie 2. oben
 
 #####3. Image auf Karte schreiben
-so ähnlich wie A)3. - nur if und of (inFile und OutFile) werden vertauscht und das Gesamte Image wird geschrieben (ohne count).
+so ähnlich wie 3. oben - nur if und of (inFile und OutFile) werden vertauscht und das gesamte Image wird geschrieben (ohne count).
 
     sudo dd bs=4m if=~/Desktop/homevisitpi0927.dmg of=/dev/rdisk99
 
