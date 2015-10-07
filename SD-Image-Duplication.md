@@ -17,6 +17,8 @@ in disk99 die Nummer ersetzen
 
 #####3. Karte lesen und Image daraus erstellen. 
 
+Wir haben zwar 16gig-Karten, aber nutzen nur eine 8gig-Partition - deswegen hier die Methode, nur den relevanten Teil der Karte einzulesen.
+
 Du brauchst 8gig freien Speicher auf der Platte! (disk-name ersetzen!)
 Name des Images mit Datum zum nicht durcheinander kommen.
 Verwende statt disk99 **r**disk99, das geht schneller. count=1910 bedeutet, dass nur die ersten 1910 4M-Blöcke (ca. 8gig) eingelesen werden.
