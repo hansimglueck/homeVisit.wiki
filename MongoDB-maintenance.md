@@ -46,12 +46,15 @@ _**Always make a backup before using this script!**_
 
 # MongoShell
 
+Every now and then we have to clean the recordings from the database on the pi.
+Make sure they are already uploaded!
+
     mongo
 
 opens up the mongo-shell
 
     use homeVisit
-    db.sessions.find().count()
-    db.sessions.remove({})
+    db.recordings.find().count()
+    db.recordings.remove({})
 
 
