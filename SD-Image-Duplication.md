@@ -34,7 +34,7 @@ Nach ca. 20 Minuten sollte das Image fertig sein.
 #####1. check disk-Name
 wie 1. oben
 #####2. unmount
-wie A)2.
+wie 2. oben
 
 #####3. Image auf Karte schreiben
 so ähnlich wie A)3. - nur if und of (inFile und OutFile) werden vertauscht und das Gesamte Image wird geschrieben (ohne count).
