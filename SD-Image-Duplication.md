@@ -11,31 +11,33 @@ Bei mir heißt sie meistens "disk1". (disk0 ist die Festplatte)
 
 #####2. auswerfen 
 
-(weiß garnicht genau, ob es muss - funktioniert aber;) - natürlich disk99 mit deiner nummer ersetzen
-
-(mit sudo?)
+in disk99 die Nummer ersetzen
 
     diskutil unmountDisk /dev/disk99
 
 #####3. Karte lesen und Image daraus erstellen. 
 
-Du brauchst 16gig freien Speicher auf der Platte! (disk-name ersetzen!)
-Name des images mit Datum zum nicht durcheinanderkommen.
+Du brauchst 8gig freien Speicher auf der Platte! (disk-name ersetzen!)
+Name des Images mit Datum zum nicht durcheinander kommen.
+Verwende statt disk99 **r**disk99, das geht schneller. count=1910 bedeutet, dass nur die ersten 1910 4M-Blöcke (ca. 8gig) eingelesen werden.
 
-    sudo dd if=/dev/disk99 of=~/Desktop/homevisitpi050315.dmg
+    sudo dd bs=4m if=/dev/rdisk99 of=~/Desktop/homevisitpi0927.dmg count=1910
 
 (Passwort = das des eigenen Rechners)
 
-#####4. lange warten (ca. 1h). nach "enter" passiert nix mehr in dem Fenster, läuft aber.
+Nach ca. 20 Minuten sollte das Image fertig sein.
 
 
 
 #### Wiederherstellen der SD-Karte aus dem Image
 
-#####1. wie A)1.
-#####2. wie A)2.
+#####1. check disk-Name
+wie 1. oben
+#####2. unmount
+wie A)2.
 
-#####3. so ähnlich wie A)3. - nur if und of (inFile und OutFile) werden vertauscht und bs=1m (keine Ahnung wofür das steht)
+#####3. Image auf Karte schreiben
+so ähnlich wie A)3. - nur if und of (inFile und OutFile) werden vertauscht und das Gesamte Image wird geschrieben (ohne count).
 
-    sudo dd bs=1m if=~/Desktop/homevisitpi050315.dmg of=/dev/disk99
+    sudo dd bs=4m if=~/Desktop/homevisitpi0927.dmg of=/dev/rdisk99
 
