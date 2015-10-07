@@ -1,8 +1,7 @@
-SD-Karte Image Erstellen
+# SD-Karte Image auf dem Rechner (Mac) erstellen
 
-A) Sichern:
 
-1. checke, wie die zu backuppende SD-Karte für den MAC heißt:
+## 1. checke, wie die zu backuppende SD-Karte für den MAC heißt:
 
     diskutil list
 
@@ -10,13 +9,13 @@ Am besten einmal mit und einmal ohne eingesteckte SD-Karte aufrufen, dann kannst
 Bei mir heißt sie meistens "disk1". (disk0 ist die Festplatte)
 
 
-2. auswerfen (weiß garnicht genau, ob es muss - funktioniert aber;) - natürlich disk99 mit deiner nummer ersetzen
+## 2. auswerfen (weiß garnicht genau, ob es muss - funktioniert aber;) - natürlich disk99 mit deiner nummer ersetzen
 
 (mit sudo?)
 
     diskutil unmountDisk /dev/disk99
 
-3. Karte lesen und Image daraus erstellen. Du brauchst 16gig freien Speicher auf der Platte! (disk-name ersetzen!)
+## 3. Karte lesen und Image daraus erstellen. Du brauchst 16gig freien Speicher auf der Platte! (disk-name ersetzen!)
 Name des images mit Datum zum nicht durcheinanderkommen.
 
 (auch ohne sudo?)
@@ -25,11 +24,11 @@ Name des images mit Datum zum nicht durcheinanderkommen.
 
 (Passwort = das des eigenen Rechners)
 
-4. lange warten (ca. 1h). nach "enter" passiert nix mehr in dem Fenster, läuft aber.
+## 4. lange warten (ca. 1h). nach "enter" passiert nix mehr in dem Fenster, läuft aber.
 
 
 
-B) Wiederherstellen
+# Wiederherstellen der SD-Karte aus dem Image
 
 1. wie A)1.
 2. wie A)2.
