@@ -57,4 +57,14 @@ opens up the mongo-shell
     db.recordings.find().count()
     db.recordings.remove({})
 
+# Repair corrupt DB-files
+
+After not shutting down correctly, very likely the database-files get corrupted.
+This is how shellscripts/repair_db is fixing it.
+
+
+    sudo /etc/init.d/mongod stop
+    sudo mongod --dbpath /var/lib/mongodb/ --repair
+    sudo chown -R mongodb:nogroup /var/lib/mongodb/
+    sudo /etc/init.d/mongod start
 
