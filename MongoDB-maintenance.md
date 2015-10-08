@@ -68,3 +68,17 @@ This is how shellscripts/repair_db is fixing it.
     sudo chown -R mongodb:nogroup /var/lib/mongodb/
     sudo /etc/init.d/mongod start
 
+Now I suggest we should switch to always repair on startup...
+For this, add first two lines of code in /etc/init.d/mongod in start_server()-function
+
+    start_server() {
+            sudo $DAEMON --dbpath $DATA --repair
+            sudo chown -R $DAEMONUSER:nogroup $DATA
+    # Start the process using the wrapper
+                start-stop-daemon --background --start --quiet --pidfile $PIDFILE \
+                            --make-pidfile --chuid $DAEMONUSER \
+                            --exec $NUMACTL $DAEMON -- $DAEMON_OPTS
+                errcode=$?
+            return $errcode
+    }
+
