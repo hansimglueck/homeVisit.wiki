@@ -43,3 +43,8 @@ so ähnlich wie 3. oben - nur if und of (inFile und OutFile) werden vertauscht u
 
     sudo dd bs=4m if=~/Desktop/homevisitpi0927.dmg of=/dev/rdisk99
 
+##### 4. Pi Umbennen 
+entsprechend der Nummer auf dem brain
+-> [hier im wiki](https://github.com/hansimglueck/homeVisit/wiki/Pi-umbenennen)
+
+
